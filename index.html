@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Girithar JM – AI & Data Science undergraduate portfolio showcasing projects, skills, and coding profiles." />
+  <meta name="keywords" content="Girithar JM, AI, Data Science, Machine Learning, Portfolio, Computer Vision, Full Stack Developer" />
+  <meta name="author" content="Girithar JM" />
+  <title>Girithar JM | AI &amp; Data Science Portfolio</title>
+
+  <!-- Favicon (placeholder – replace with your own) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== ANIMATED BACKGROUND ========== -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Girithar JM – Home">
+        <span class="logo-bracket">&lt;</span>GIRITHAR JM<span class="logo-bracket"> /&gt;</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#education" class="nav-link" role="menuitem">Education</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#profiles" class="nav-link" role="menuitem">Coding Profiles</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+        <i class="fas fa-moon" id="theme-icon"></i>
+      </button>
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting reveal">Hello, I'm</p>
+        <h1 class="hero-name reveal">
+          <span class="gradient-text">Girithar JM</span>
+        </h1>
+        <div class="hero-role reveal">
+          <span class="role-prefix">I'm a </span>
+          <span class="typed-text" id="typed-text"></span>
+          <span class="cursor" aria-hidden="true">|</span>
+        </div>
+        <p class="hero-description reveal">
+          I am an Artificial Intelligence &amp; Data Science undergraduate passionate about building intelligent applications that solve real-world challenges. I explore Artificial Intelligence, Computer Vision, Machine Learning, UAV technologies, automation, and full-stack development.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Explore My Work
+          </a>
+          <a href="assets/resume.pdf" class="btn btn-secondary" id="resume-btn" download>
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-envelope"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://www.linkedin.com/in/girithar-j-m-863922376" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/giritharjm2025aids-cpu" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <!-- AI-themed SVG illustration -->
+        <div class="hero-illustration">
+          <div class="ai-orb">
+            <div class="orb-ring ring-1"></div>
+            <div class="orb-ring ring-2"></div>
+            <div class="orb-ring ring-3"></div>
+            <div class="orb-core">
+              <i class="fas fa-brain"></i>
+            </div>
+          </div>
+          <!-- Floating tech icons -->
+          <div class="floating-icons">
+            <span class="float-icon fi-1"><i class="fab fa-python"></i></span>
+            <span class="float-icon fi-2"><i class="fas fa-robot"></i></span>
+            <span class="float-icon fi-3"><i class="fas fa-code"></i></span>
+            <span class="float-icon fi-4"><i class="fas fa-database"></i></span>
+            <span class="float-icon fi-5"><i class="fas fa-microchip"></i></span>
+            <span class="float-icon fi-6"><i class="fas fa-network-wired"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="gradient-text">Who I Am</span>
+      </h2>
+      <p class="section-subtitle reveal">Get to know me</p>
+
+      <div class="about-content">
+        <div class="about-text reveal">
+          <p>
+            I am an Artificial Intelligence &amp; Data Science undergraduate at <strong>Sri Eshwar College of Engineering</strong> with a strong passion for Artificial Intelligence, Computer Vision, Machine Learning, and Full-Stack Web Development.
+          </p>
+          <p>
+            I enjoy building intelligent software that solves real-world challenges. My interests include AI-powered applications, UAV technologies, automation, web development, and problem solving.
+          </p>
+          <p>
+            I actively participate in hackathons, coding competitions, and continuously improve my technical skills through projects and online learning.
+          </p>
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card reveal" data-delay="0">
+            <div class="about-card-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3>AI &amp; Machine Learning</h3>
+            <p>Exploring intelligent systems, computer vision, and deep learning to solve complex problems.</p>
+          </div>
+
+          <div class="about-card reveal" data-delay="100">
+            <div class="about-card-icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <h3>Problem Solving</h3>
+            <p>Competitive coding, algorithmic thinking, and data structure mastery for efficient solutions.</p>
+          </div>
+
+          <div class="about-card reveal" data-delay="200">
+            <div class="about-card-icon">
+              <i class="fas fa-layer-group"></i>
+            </div>
+            <h3>Full-Stack Development</h3>
+            <p>Building responsive web applications with modern technologies from frontend to backend.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION SECTION ========== -->
+  <section id="education" class="section education">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="gradient-text">Education</span>
+      </h2>
+      <p class="section-subtitle reveal">My academic journey</p>
+
+      <div class="timeline">
+        <!-- College -->
+        <div class="timeline-item reveal" data-delay="0">
+          <div class="timeline-dot">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-badge">2023 – Present</div>
+            <h3>Sri Eshwar College of Engineering</h3>
+            <p class="timeline-degree">B.Tech – Artificial Intelligence and Data Science</p>
+            <div class="timeline-stat">
+              <span class="stat-label">CGPA</span>
+              <span class="stat-value counter" data-target="8.0" data-decimals="1">0</span>
+              <span class="stat-suffix">/ 10</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12th -->
+        <div class="timeline-item reveal" data-delay="100">
+          <div class="timeline-dot">
+            <i class="fas fa-school"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-badge">2022 – 2023</div>
+            <h3>Thenmalar Higher Secondary School</h3>
+            <p class="timeline-degree">Higher Secondary Education (12th)</p>
+            <div class="timeline-stat">
+              <span class="stat-label">Percentage</span>
+              <span class="stat-value counter" data-target="94.67" data-decimals="2">0</span>
+              <span class="stat-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10th -->
+        <div class="timeline-item reveal" data-delay="200">
+          <div class="timeline-dot">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-badge">2020 – 2021</div>
+            <h3>Thenmalar Higher Secondary School</h3>
+            <p class="timeline-degree">Secondary Education (10th)</p>
+            <div class="timeline-stat">
+              <span class="stat-label">Percentage</span>
+              <span class="stat-value counter" data-target="92.8" data-decimals="1">0</span>
+              <span class="stat-suffix">%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="gradient-text">Technical Skills</span>
+      </h2>
+      <p class="section-subtitle reveal">Technologies I work with</p>
+
+      <div class="skills-grid">
+        <!-- Languages & Core -->
+        <div class="skill-category reveal" data-delay="0">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fas fa-code"></i></div>
+            <h3>Languages &amp; Core</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-tag"><i class="fas fa-c"></i> C</span>
+            <span class="skill-tag"><i class="fas fa-c"></i> C++</span>
+            <span class="skill-tag"><i class="fab fa-js-square"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fas fa-project-diagram"></i> DSA</span>
+          </div>
+        </div>
+
+        <!-- AI & ML -->
+        <div class="skill-category reveal" data-delay="100">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fas fa-brain"></i></div>
+            <h3>AI &amp; Machine Learning</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fas fa-crosshairs"></i> YOLO – Object Detection</span>
+            <span class="skill-tag"><i class="fas fa-eye"></i> Computer Vision</span>
+            <span class="skill-tag"><i class="fas fa-robot"></i> Machine Learning</span>
+            <span class="skill-tag"><i class="fas fa-image"></i> Image Processing</span>
+            <span class="skill-tag"><i class="fas fa-camera"></i> OpenCV</span>
+          </div>
+        </div>
+
+        <!-- Web Development -->
+        <div class="skill-category reveal" data-delay="200">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fas fa-globe"></i></div>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fas fa-flask"></i> Flask</span>
+            <span class="skill-tag"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> SQLite</span>
+            <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+          </div>
+        </div>
+
+        <!-- Developer Tools -->
+        <div class="skill-category reveal" data-delay="300">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon"><i class="fas fa-tools"></i></div>
+            <h3>Developer Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+            <span class="skill-tag"><i class="fas fa-code"></i> VS Code</span>
+            <span class="skill-tag"><i class="fas fa-cloud"></i> Google Colab</span>
+            <span class="skill-tag"><i class="fas fa-paint-brush"></i> Canva</span>
+            <span class="skill-tag"><i class="fas fa-file-word"></i> MS Word</span>
+            <span class="skill-tag"><i class="fas fa-file-excel"></i> Excel</span>
+            <span class="skill-tag"><i class="fas fa-terminal"></i> Code::Blocks</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="gradient-text">My Projects</span>
+      </h2>
+      <p class="section-subtitle reveal">Recent work I'm proud of</p>
+
+      <div class="projects-grid">
+        <!-- Project 1: Healsoon -->
+        <div class="project-card glass-card reveal" data-delay="0">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-heartbeat"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <!-- Replace # with actual project URL -->
+                <a href="#" class="project-link" title="View Project" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <!-- Replace # with actual GitHub URL -->
+                <a href="#" class="project-link" title="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Healsoon</h3>
+            <p class="project-subtitle">AI-Driven Emergency Orchestration &amp; Predictive Resource Management System for Smart Hospitals</p>
+            <p class="project-desc">An intelligent healthcare solution designed to support emergency orchestration and predictive hospital resource management using AI-driven insights.</p>
+            <div class="project-tags">
+              <span>AI</span>
+              <span>Machine Learning</span>
+              <span>Python</span>
+              <span>Data Analytics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Petcare -->
+        <div class="project-card glass-card reveal" data-delay="100">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-paw"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" title="View Project" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" title="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Petcare</h3>
+            <p class="project-subtitle">Pet Shop Management System</p>
+            <p class="project-desc">A web-based pet shop management application designed to manage pet details, inventory, customer information, billing, and shop operations.</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>SQLite</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Course Bloom -->
+        <div class="project-card glass-card reveal" data-delay="200">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-book-reader"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" title="View Project" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+                <a href="#" class="project-link" title="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Course Bloom</h3>
+            <p class="project-subtitle">Centralized Online Learning Resource Platform</p>
+            <p class="project-desc">A platform designed to provide centralized access to online courses and learning resources, helping users organize and discover educational content.</p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CODING PROFILES SECTION ========== -->
+  <section id="profiles" class="section profiles">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="gradient-text">Coding &amp; Professional Profiles</span>
+      </h2>
+      <p class="section-subtitle reveal">My online presence</p>
+
+      <div class="profiles-grid">
+        <!-- LinkedIn -->
+        <div class="profile-card glass-card reveal" data-delay="0">
+          <div class="profile-icon linkedin-icon">
+            <i class="fab fa-linkedin-in"></i>
+          </div>
+          <h3>LinkedIn</h3>
+          <p>Professional networking and career updates.</p>
+          <a href="https://www.linkedin.com/in/girithar-j-m-863922376?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+            Visit Profile <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- GitHub -->
+        <div class="profile-card glass-card reveal" data-delay="100">
+          <div class="profile-icon github-icon">
+            <i class="fab fa-github"></i>
+          </div>
+          <h3>GitHub</h3>
+          <p>Open source projects and code repositories.</p>
+          <a href="https://github.com/giritharjm2025aids-cpu" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+            Visit Profile <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- LeetCode -->
+        <div class="profile-card glass-card reveal" data-delay="200">
+          <div class="profile-icon leetcode-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>LeetCode</h3>
+          <p>Competitive programming and problem solving.</p>
+          <a href="https://leetcode.com/u/giritharjm/" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+            Visit Profile <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- CodeChef -->
+        <div class="profile-card glass-card reveal" data-delay="300">
+          <div class="profile-icon codechef-icon">
+            <i class="fas fa-utensils"></i>
+          </div>
+          <h3>CodeChef</h3>
+          <p>Competitive coding challenges and contests.</p>
+          <a href="https://www.codechef.com/users/girithar_123" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+            Visit Profile <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- SkillRack -->
+        <div class="profile-card glass-card reveal" data-delay="400">
+          <div class="profile-icon skillrack-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3>SkillRack</h3>
+          <p>Programming practice and skill assessments.</p>
+          <a href="https://www.skillrack.com/faces/resume.xhtml?id=557372&key=03a1150fe7488eacbb86dd37ff3efb74ce9e247a" target="_blank" rel="noopener noreferrer" class="btn btn-sm">
+            Visit Profile <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS SECTION ========== -->
+  <section id="achievements" class="section achievements">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="gradient-text">Achievements</span>
+      </h2>
+      <p class="section-subtitle reveal">Milestones along the way</p>
+
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card reveal" data-delay="0">
+          <div class="achievement-icon"><i class="fas fa-award"></i></div>
+          <h3>Academic Excellence</h3>
+          <p>Scored <strong>94.67%</strong> in 12th Standard Board Examinations.</p>
+        </div>
+
+        <div class="achievement-card glass-card reveal" data-delay="100">
+          <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+          <h3>Academic Excellence</h3>
+          <p>Scored <strong>92.8%</strong> in 10th Standard Board Examinations.</p>
+        </div>
+
+        <div class="achievement-card glass-card reveal" data-delay="200">
+          <div class="achievement-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>College CGPA</h3>
+          <p>Maintaining a CGPA of <strong>8.0</strong> at Sri Eshwar College of Engineering.</p>
+        </div>
+
+        <div class="achievement-card glass-card reveal" data-delay="300">
+          <div class="achievement-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Active Learning</h3>
+          <p>Continuously learning AI, Machine Learning, Computer Vision, and Full-Stack Development.</p>
+        </div>
+
+        <!-- Add more achievements below as needed -->
+        <!--
+        <div class="achievement-card glass-card reveal" data-delay="400">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <h3>Hackathon Win</h3>
+          <p>Your achievement description here.</p>
+        </div>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title reveal">
+        <span class="gradient-text">Let's Connect</span>
+      </h2>
+      <p class="section-subtitle reveal">
+        Have an interesting project, internship opportunity, or collaboration idea? Feel free to connect with me!
+      </p>
+
+      <div class="contact-wrapper">
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-user"></i></div>
+            <div>
+              <h4>Name</h4>
+              <p>Girithar JM</p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:girithar.jm2025aids@sece.ac.in">girithar.jm2025aids@sece.ac.in</a></p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:8056814131">8056814131</a></p>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-university"></i></div>
+            <div>
+              <h4>College</h4>
+              <p>Sri Eshwar College of Engineering</p>
+            </div>
+          </div>
+
+          <div class="contact-buttons">
+            <a href="mailto:girithar.jm2025aids@sece.ac.in" class="btn btn-primary">
+              <i class="fas fa-envelope"></i> Email Me
+            </a>
+            <a href="tel:8056814131" class="btn btn-secondary">
+              <i class="fas fa-phone"></i> Call Me
+            </a>
+            <a href="https://www.linkedin.com/in/girithar-j-m-863922376" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fab fa-linkedin-in"></i> LinkedIn
+            </a>
+            <a href="https://github.com/giritharjm2025aids-cpu" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="form-name">Name <span class="required">*</span></label>
+            <input type="text" id="form-name" name="name" placeholder="Your Name" required />
+            <span class="form-error" id="error-name"></span>
+          </div>
+          <div class="form-group">
+            <label for="form-email">Email <span class="required">*</span></label>
+            <input type="email" id="form-email" name="email" placeholder="your@email.com" required />
+            <span class="form-error" id="error-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject <span class="required">*</span></label>
+            <input type="text" id="form-subject" name="subject" placeholder="Subject" required />
+            <span class="form-error" id="error-subject"></span>
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message <span class="required">*</span></label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Your message..." required></textarea>
+            <span class="form-error" id="error-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note">
+            <i class="fas fa-info-circle"></i>
+            This form requires a backend service (e.g., Formspree, EmailJS) to send messages.
+            Currently, it validates input only. Connect a backend to enable submissions.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3><span class="logo-bracket">&lt;</span>GIRITHAR JM<span class="logo-bracket"> /&gt;</span></h3>
+          <p>Building Intelligent Solutions. Exploring the Future of AI.</p>
+        </div>
+
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/girithar-j-m-863922376" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/giritharjm2025aids-cpu" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://leetcode.com/u/giritharjm/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><i class="fas fa-code"></i></a>
+          <a href="https://www.codechef.com/users/girithar_123" target="_blank" rel="noopener noreferrer" aria-label="CodeChef"><i class="fas fa-utensils"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Girithar JM. All Rights Reserved.</p>
+      </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
